@@ -17,6 +17,6 @@
 - **7/11/2024**
   - Made a lot of progress on the functionality front yesterday and tested 2/3 operations (Delete and Create). Today I will test the Overwrite function and start cleaning up the code (making methods more readable and adding comments)
   - Might have a meeting with the boss and discuss unit testing or function testing. Demo is next Mon and I feel really confident. Pretty sure I could just give it to them now but I still need to test more. 
- - Just went over current program and I see some issues that are pretty hard to fix. Specifically the recursive reconnecting function is messing with pywinauto and its functionality. I think a solution would be adding a message box to ensure the erp system is running parallel to the program and throw away the existing reconnecting method.
+  - Just went over current program and I see some issues that are pretty hard to fix. Specifically the recursive reconnecting function is messing with pywinauto and its functionality. I think a solution would be adding a message box to ensure the erp system is running parallel to the program and throw away the existing reconnecting method.
 
 
