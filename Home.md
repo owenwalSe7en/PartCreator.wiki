@@ -23,6 +23,7 @@
     - Ensuring that when trying to reconnect, the program sends the messagebox and terminates
     - Testing all the input validation for file information (sheets, columns, rows, file)
     - Testing out the blank option and all validation for label information
+    - Experimenting with creating pre-existing parts and overwriting/deleting non-existing parts
   - In addition, I will continue drafting the procedure
   - Also, I will be revising the comments I make to have a more professional look and tone
 
