@@ -24,5 +24,6 @@
     - Testing all the input validation for file information (sheets, columns, rows, file)
     - Testing out the blank option and all validation for label information
   - In addition, I will continue drafting the procedure
+  - Also, I will be revising the comments I make to have a more professional look and tone
 
 
